@@ -1,0 +1,20 @@
+flowchart LR
+    subgraph Faults["Injected Transit Faults"]
+        W["BGP Withdrawal (ASN 65001)"]
+        T["Link Down (ASN 65101)"]
+        A["Asymmetry Shift (ASN 65201)"]
+        F["Flap Storm (ASN 65301)"]
+    end
+
+    subgraph Gate["Convergence & Loss Gate"]
+        E["drillctl Evaluator"]
+        BH["Blackhole Flag Check"]
+    end
+
+    subgraph Out["Artifacts & Chain"]
+        CSV["transit-drills-matrix.csv"]
+        XML["transit-drills-junit.xml"]
+        L["SHA-256 Drill Ledger"]
+    end
+
+    W & T & A & F --> E --> BH --> CSV & XML & L

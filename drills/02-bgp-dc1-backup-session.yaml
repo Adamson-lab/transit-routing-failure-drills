@@ -1,0 +1,15 @@
+drill_id: drill-bgp-withdraw-002
+provider: bgp-route-withdrawal
+environment: wan-core
+fault_type: PRIMARY_LINK_DOWN
+prefix_cidr: 172.24.0.0/16
+local_asn: 64512
+peer_asn: 65002
+failover_expected: true
+max_convergence_ms: 2000.0
+simulated_convergence_ms: 680.0
+max_loss_pct: 1.0
+simulated_loss_pct: 0.2
+failover_succeeded: true
+blackhole_detected: false
+owner_team: backbone-net

@@ -1,0 +1,28 @@
+{
+  "blackhole_detected": false,
+  "convergence_within_sla": true,
+  "drill_id": "drill-tgw-failover-006",
+  "drill_tags": [
+    "nonprod_transit",
+    "failover_required",
+    "zero_blackhole",
+    "convergence_loss_sla_met"
+  ],
+  "environment": "staging",
+  "failover_expected": true,
+  "failover_matched": true,
+  "failover_succeeded": true,
+  "failure_reasons": [],
+  "fault_type": "PRIMARY_LINK_DOWN",
+  "local_asn": 64520,
+  "loss_within_sla": true,
+  "max_convergence_ms": 2500.0,
+  "max_loss_pct": 1.0,
+  "owner_team": "hybrid-sre",
+  "peer_asn": 65103,
+  "prefix_cidr": "10.40.0.0/16",
+  "provider": "transit-gateway-failover",
+  "simulated_convergence_ms": 890.0,
+  "simulated_loss_pct": 0.3,
+  "status": "PASS"
+}

@@ -1,0 +1,4 @@
+provider_id: transit-gateway-failover
+drill_engine: TRANSIT_GATEWAY_ATTACHMENT_AND_ROUTE_TABLE_FAILOVER
+default_max_convergence_ms: 2000.0
+tracks_as_path_shift: true

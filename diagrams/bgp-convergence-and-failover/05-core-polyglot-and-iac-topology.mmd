@@ -1,0 +1,21 @@
+flowchart TD
+    subgraph Core["Python drillctl Engine"]
+        CLI["cli.py (validate / run / compile)"]
+        Eval["evaluator.py (SLA & Blackhole)"]
+        Chain["ledger/drill_chain.py (SHA-256)"]
+        CLI --> Eval --> Chain
+    end
+
+    subgraph Polyglot["Go, Rust & TypeScript Tools"]
+        GoB["src/go_bgp_probe/bgp_probe.go"]
+        RsT["src/rust_route_timer/route_timer.rs"]
+        TsS["src/ts_convergence_sim/sim.ts"]
+    end
+
+    subgraph IaC["Terraform & Rego"]
+        TF["infra/stacks/transit-routing-gameday-suite"]
+        Rego["policies/transit_drill_guardrails.rego"]
+    end
+
+    CLI -.-> GoB & RsT & TsS
+    CLI -.-> TF & Rego

@@ -1,0 +1,9 @@
+stateDiagram-v2
+    [*] --> DrillSpecs: Author 12 drills/*.yaml
+    DrillSpecs --> SchemaGate: Validate ASN, CIDR, Fault & SLA
+    SchemaGate --> DrillEvaluator: All 12 Drills Valid
+    DrillEvaluator --> FailoverCheck: failover_expected=true
+    DrillEvaluator --> SinkholeCheck: failover_expected=false
+    FailoverCheck --> ReportCompiler: Emit JSON, CSV, JUnit, TXT & Ledger
+    SinkholeCheck --> ReportCompiler: Emit JSON, CSV, JUnit, TXT & Ledger
+    ReportCompiler --> [*]

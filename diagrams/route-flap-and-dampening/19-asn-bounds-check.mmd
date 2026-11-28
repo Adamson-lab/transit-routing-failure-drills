@@ -1,0 +1,4 @@
+flowchart LR
+    ASN["local_asn / peer_asn"] --> Check{"1 <= ASN <= 4294967294?"}
+    Check -->|Yes| Valid["Valid ASN"]
+    Check -->|No| Reject["Validation Error"]

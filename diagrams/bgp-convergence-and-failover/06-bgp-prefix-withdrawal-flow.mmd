@@ -1,0 +1,3 @@
+flowchart LR
+    Peer["ASN 65001"] -->|Withdraw 10.10.0.0/16| Local["ASN 64512"]
+    Local -->|420ms <= 1500ms| Backup["Backup Path Active"]

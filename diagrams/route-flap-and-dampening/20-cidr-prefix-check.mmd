@@ -1,0 +1,4 @@
+flowchart LR
+    CIDR["prefix_cidr"] --> Slash{"'/' present and len >= 7?"}
+    Slash -->|Yes| Valid["Valid Prefix"]
+    Slash -->|No| Reject["Validation Error"]

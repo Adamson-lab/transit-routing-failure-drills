@@ -1,0 +1,3 @@
+flowchart LR
+    Shared["10.250.0.0/16"] -->|BGP Withdraw| RT["TGW Route Table"]
+    RT -->|740ms <= 2200ms| Alt["Alternate Route"]

@@ -1,0 +1,92 @@
+{
+  "chain_valid": true,
+  "entries": [
+    {
+      "drill_id": "drill-asym-path-007",
+      "entry_hash": "1f27bc2dcf0159165177caa9db7fcde11ee8debb69c49531c99fd3cd12e5eb94",
+      "operation": "evaluated_routing_drill",
+      "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+      "seq": 1
+    },
+    {
+      "drill_id": "drill-asym-path-008",
+      "entry_hash": "085fba91d2d20cb60bfcb0ea95cd045c593e8fff2aaea4532e1c7b87c15f6d8d",
+      "operation": "evaluated_routing_drill",
+      "prev_hash": "1f27bc2dcf0159165177caa9db7fcde11ee8debb69c49531c99fd3cd12e5eb94",
+      "seq": 2
+    },
+    {
+      "drill_id": "drill-asym-path-009",
+      "entry_hash": "84e7596b21d9c504a4c621566d5067d25de1a17ec5de251c38ea37b26b26d2e6",
+      "operation": "evaluated_routing_drill",
+      "prev_hash": "085fba91d2d20cb60bfcb0ea95cd045c593e8fff2aaea4532e1c7b87c15f6d8d",
+      "seq": 3
+    },
+    {
+      "drill_id": "drill-bgp-withdraw-001",
+      "entry_hash": "aed8aa9bd05154d6960c19ed2c5f09bcb61fe59f0817e9a0473e99cef8647bc9",
+      "operation": "evaluated_routing_drill",
+      "prev_hash": "84e7596b21d9c504a4c621566d5067d25de1a17ec5de251c38ea37b26b26d2e6",
+      "seq": 4
+    },
+    {
+      "drill_id": "drill-bgp-withdraw-002",
+      "entry_hash": "454bff2d89386101e6c83b7d9d83c9eb44f456b8a388c8176b9404bbeb5b481e",
+      "operation": "evaluated_routing_drill",
+      "prev_hash": "aed8aa9bd05154d6960c19ed2c5f09bcb61fe59f0817e9a0473e99cef8647bc9",
+      "seq": 5
+    },
+    {
+      "drill_id": "drill-bgp-withdraw-003",
+      "entry_hash": "8ce13cbc76b04c4ab44d5b32493b1c4387170f584f93b4a5ce443aa2db561018",
+      "operation": "evaluated_routing_drill",
+      "prev_hash": "454bff2d89386101e6c83b7d9d83c9eb44f456b8a388c8176b9404bbeb5b481e",
+      "seq": 6
+    },
+    {
+      "drill_id": "drill-flap-damp-010",
+      "entry_hash": "98ccf481ac576a5d41d04661dae0f3634964289731656a37ee4515fa2f6ebf1c",
+      "operation": "evaluated_routing_drill",
+      "prev_hash": "8ce13cbc76b04c4ab44d5b32493b1c4387170f584f93b4a5ce443aa2db561018",
+      "seq": 7
+    },
+    {
+      "drill_id": "drill-flap-damp-011",
+      "entry_hash": "22f6daf7bc071076b121e73b03cc1357016bfd6f601f3aa91204cd98b2ee82f0",
+      "operation": "evaluated_routing_drill",
+      "prev_hash": "98ccf481ac576a5d41d04661dae0f3634964289731656a37ee4515fa2f6ebf1c",
+      "seq": 8
+    },
+    {
+      "drill_id": "drill-flap-damp-012",
+      "entry_hash": "500427ed0b244488068d9bbc5baaff10fff5f5ec01de0c04bf18db7e84b98b81",
+      "operation": "evaluated_routing_drill",
+      "prev_hash": "22f6daf7bc071076b121e73b03cc1357016bfd6f601f3aa91204cd98b2ee82f0",
+      "seq": 9
+    },
+    {
+      "drill_id": "drill-tgw-failover-004",
+      "entry_hash": "4e04836aca4163174e583a71a6bf4918cdb6c826fa1022d523c7a8e485a4e4b0",
+      "operation": "evaluated_routing_drill",
+      "prev_hash": "500427ed0b244488068d9bbc5baaff10fff5f5ec01de0c04bf18db7e84b98b81",
+      "seq": 10
+    },
+    {
+      "drill_id": "drill-tgw-failover-005",
+      "entry_hash": "b298efe340c3d30e63019ba0397b9e433acd792bf37f65a1242b663a8fde8deb",
+      "operation": "evaluated_routing_drill",
+      "prev_hash": "4e04836aca4163174e583a71a6bf4918cdb6c826fa1022d523c7a8e485a4e4b0",
+      "seq": 11
+    },
+    {
+      "drill_id": "drill-tgw-failover-006",
+      "entry_hash": "cdd2653585d22830b7cecd1302d4c025be70ceda0bf8f3a49efd71fd7907774b",
+      "operation": "evaluated_routing_drill",
+      "prev_hash": "b298efe340c3d30e63019ba0397b9e433acd792bf37f65a1242b663a8fde8deb",
+      "seq": 12
+    }
+  ],
+  "entry_count": 12,
+  "head_hash": "cdd2653585d22830b7cecd1302d4c025be70ceda0bf8f3a49efd71fd7907774b",
+  "status_message": "ok"
+}

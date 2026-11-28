@@ -1,0 +1,3 @@
+flowchart LR
+    BH{"blackhole_detected?"} -->|true on required failover| Fail["FAIL Drill"]
+    BH -->|false| Pass["Continue SLA Check"]

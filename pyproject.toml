@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "drillctl"
+version = "2.0.0"
+description = "Transit Routing Failure Drills as Code: declarative BGP/TGW/AS-path failure scenarios, convergence SLA gating, failover verification, JUnit/CSV/JSON/TXT reports, and SHA-256 audit ledger"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+drillctl = "drillctl.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

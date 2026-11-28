@@ -1,0 +1,28 @@
+{
+  "blackhole_detected": false,
+  "convergence_within_sla": true,
+  "drill_id": "drill-flap-damp-012",
+  "drill_tags": [
+    "nonprod_transit",
+    "failover_required",
+    "zero_blackhole",
+    "convergence_loss_sla_met"
+  ],
+  "environment": "staging",
+  "failover_expected": true,
+  "failover_matched": true,
+  "failover_succeeded": true,
+  "failure_reasons": [],
+  "fault_type": "BGP_WITHDRAWAL",
+  "local_asn": 64540,
+  "loss_within_sla": true,
+  "max_convergence_ms": 2500.0,
+  "max_loss_pct": 0.5,
+  "owner_team": "sre-routing",
+  "peer_asn": 65303,
+  "prefix_cidr": "10.60.0.0/16",
+  "provider": "route-flap-dampening",
+  "simulated_convergence_ms": 780.0,
+  "simulated_loss_pct": 0.1,
+  "status": "PASS"
+}

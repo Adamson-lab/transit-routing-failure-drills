@@ -1,0 +1,15 @@
+drill_id: drill-asym-path-008
+provider: asymmetric-routing-drill
+environment: prod
+fault_type: ASYMMETRIC_PATH_SHIFT
+prefix_cidr: 10.35.0.0/16
+local_asn: 64530
+peer_asn: 65202
+failover_expected: true
+max_convergence_ms: 1800.0
+simulated_convergence_ms: 590.0
+max_loss_pct: 0.3
+simulated_loss_pct: 0.09
+failover_succeeded: true
+blackhole_detected: false
+owner_team: net-sec

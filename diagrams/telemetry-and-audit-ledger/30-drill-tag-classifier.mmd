@@ -1,0 +1,4 @@
+flowchart TB
+    Res["RoutingDrillResult"] --> Tag1["critical_transit / nonprod_transit"]
+    Res --> Tag2["failover_required / sinkhole_guard_expected"]
+    Res --> Tag3["zero_blackhole / convergence_loss_sla_met"]

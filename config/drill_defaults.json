@@ -1,0 +1,21 @@
+{
+  "allowed_providers": [
+    "bgp-route-withdrawal",
+    "transit-gateway-failover",
+    "asymmetric-routing-drill",
+    "route-flap-dampening"
+  ],
+  "allowed_fault_types": [
+    "PRIMARY_LINK_DOWN",
+    "BGP_WITHDRAWAL",
+    "ROUTE_FLAP_STORM",
+    "ASYMMETRIC_PATH_SHIFT",
+    "BLACKHOLE_ROUTE_LEAK"
+  ],
+  "allowed_environments": ["prod", "staging", "dev", "shared-services", "wan-core"],
+  "min_asn": 1,
+  "max_asn": 4294967294,
+  "default_max_convergence_ms": 2500.0,
+  "min_loss_pct": 0.0,
+  "max_loss_pct": 100.0
+}

@@ -1,0 +1,15 @@
+drill_id: drill-tgw-failover-006
+provider: transit-gateway-failover
+environment: staging
+fault_type: PRIMARY_LINK_DOWN
+prefix_cidr: 10.40.0.0/16
+local_asn: 64520
+peer_asn: 65103
+failover_expected: true
+max_convergence_ms: 2500.0
+simulated_convergence_ms: 890.0
+max_loss_pct: 1.0
+simulated_loss_pct: 0.3
+failover_succeeded: true
+blackhole_detected: false
+owner_team: hybrid-sre

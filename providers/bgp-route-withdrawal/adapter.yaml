@@ -1,0 +1,4 @@
+provider_id: bgp-route-withdrawal
+drill_engine: BGP_PREFIX_WITHDRAWAL_AND_RIB_CONVERGENCE_SIM
+default_max_convergence_ms: 1500.0
+tracks_as_path_shift: true

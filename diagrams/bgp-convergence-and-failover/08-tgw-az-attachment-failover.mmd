@@ -1,0 +1,3 @@
+flowchart LR
+    AZ1["AZ-1 Attachment"] -->|Failover| TGW["Transit Gateway"]
+    TGW -->|510ms <= 1800ms| AZ2["AZ-2 Attachment"]

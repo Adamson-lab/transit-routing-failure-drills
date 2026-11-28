@@ -1,0 +1,4 @@
+flowchart LR
+    Loss["simulated_loss_pct"] --> Le{"<= max_loss_pct?"}
+    Le -->|Yes| Pass["Loss SLA Met"]
+    Le -->|No| Fail["Loss SLA Violated"]

@@ -1,0 +1,3 @@
+flowchart LR
+    Flap["172.16.40.0/24 Flap"] --> Damp["Flap Dampening"]
+    Damp -->|1120ms <= 3000ms| Stable["PASS"]

@@ -1,0 +1,15 @@
+drill_id: drill-asym-path-009
+provider: asymmetric-routing-drill
+environment: dev
+fault_type: BLACKHOLE_ROUTE_LEAK
+prefix_cidr: 10.99.0.0/16
+local_asn: 64530
+peer_asn: 65203
+failover_expected: false
+max_convergence_ms: 2000.0
+simulated_convergence_ms: 120.0
+max_loss_pct: 100.0
+simulated_loss_pct: 100.0
+failover_succeeded: false
+blackhole_detected: true
+owner_team: net-sec

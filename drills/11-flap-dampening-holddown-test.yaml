@@ -1,0 +1,15 @@
+drill_id: drill-flap-damp-011
+provider: route-flap-dampening
+environment: prod
+fault_type: ROUTE_FLAP_STORM
+prefix_cidr: 10.50.0.0/16
+local_asn: 64540
+peer_asn: 65302
+failover_expected: true
+max_convergence_ms: 2800.0
+simulated_convergence_ms: 950.0
+max_loss_pct: 1.0
+simulated_loss_pct: 0.25
+failover_succeeded: true
+blackhole_detected: false
+owner_team: core-wan

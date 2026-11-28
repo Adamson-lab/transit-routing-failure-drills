@@ -1,0 +1,4 @@
+provider_id: asymmetric-routing-drill
+drill_engine: FORWARD_REVERSE_PATH_ASYMMETRY_DETECTOR
+default_max_convergence_ms: 1800.0
+tracks_as_path_shift: true

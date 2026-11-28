@@ -1,0 +1,15 @@
+drill_id: drill-bgp-withdraw-001
+provider: bgp-route-withdrawal
+environment: prod
+fault_type: BGP_WITHDRAWAL
+prefix_cidr: 10.10.0.0/16
+local_asn: 64512
+peer_asn: 65001
+failover_expected: true
+max_convergence_ms: 1500.0
+simulated_convergence_ms: 420.0
+max_loss_pct: 0.5
+simulated_loss_pct: 0.1
+failover_succeeded: true
+blackhole_detected: false
+owner_team: core-wan

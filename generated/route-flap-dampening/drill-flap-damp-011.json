@@ -1,0 +1,28 @@
+{
+  "blackhole_detected": false,
+  "convergence_within_sla": true,
+  "drill_id": "drill-flap-damp-011",
+  "drill_tags": [
+    "critical_transit",
+    "failover_required",
+    "zero_blackhole",
+    "convergence_loss_sla_met"
+  ],
+  "environment": "prod",
+  "failover_expected": true,
+  "failover_matched": true,
+  "failover_succeeded": true,
+  "failure_reasons": [],
+  "fault_type": "ROUTE_FLAP_STORM",
+  "local_asn": 64540,
+  "loss_within_sla": true,
+  "max_convergence_ms": 2800.0,
+  "max_loss_pct": 1.0,
+  "owner_team": "core-wan",
+  "peer_asn": 65302,
+  "prefix_cidr": "10.50.0.0/16",
+  "provider": "route-flap-dampening",
+  "simulated_convergence_ms": 950.0,
+  "simulated_loss_pct": 0.25,
+  "status": "PASS"
+}

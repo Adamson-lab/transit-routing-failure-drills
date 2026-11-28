@@ -1,0 +1,28 @@
+{
+  "blackhole_detected": true,
+  "convergence_within_sla": true,
+  "drill_id": "drill-asym-path-009",
+  "drill_tags": [
+    "nonprod_transit",
+    "sinkhole_guard_expected",
+    "blackhole_observed",
+    "convergence_loss_sla_met"
+  ],
+  "environment": "dev",
+  "failover_expected": false,
+  "failover_matched": true,
+  "failover_succeeded": false,
+  "failure_reasons": [],
+  "fault_type": "BLACKHOLE_ROUTE_LEAK",
+  "local_asn": 64530,
+  "loss_within_sla": true,
+  "max_convergence_ms": 2000.0,
+  "max_loss_pct": 100.0,
+  "owner_team": "net-sec",
+  "peer_asn": 65203,
+  "prefix_cidr": "10.99.0.0/16",
+  "provider": "asymmetric-routing-drill",
+  "simulated_convergence_ms": 120.0,
+  "simulated_loss_pct": 100.0,
+  "status": "PASS"
+}

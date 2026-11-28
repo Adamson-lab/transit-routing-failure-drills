@@ -1,0 +1,3 @@
+flowchart LR
+    Leak["198.51.100.0/24 Leak"] --> Filter["Route Filter & Converge"]
+    Filter -->|390ms <= 1200ms| Ok["PASS Zero Blackhole"]

@@ -1,0 +1,15 @@
+drill_id: drill-tgw-failover-004
+provider: transit-gateway-failover
+environment: prod
+fault_type: PRIMARY_LINK_DOWN
+prefix_cidr: 10.20.0.0/16
+local_asn: 64520
+peer_asn: 65101
+failover_expected: true
+max_convergence_ms: 1800.0
+simulated_convergence_ms: 510.0
+max_loss_pct: 0.25
+simulated_loss_pct: 0.08
+failover_succeeded: true
+blackhole_detected: false
+owner_team: cloud-transit

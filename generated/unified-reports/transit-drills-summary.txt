@@ -1,0 +1,16 @@
+TRANSIT ROUTING FAILURE DRILLS — EXECUTION SUMMARY
+==========================================================
+[PASS] drill-asym-path-007 (asymmetric-routing-drill/ASYMMETRIC_PATH_SHIFT) prefix=10.30.0.0/16 conv=460.0ms/1600.0ms
+[PASS] drill-asym-path-008 (asymmetric-routing-drill/ASYMMETRIC_PATH_SHIFT) prefix=10.35.0.0/16 conv=590.0ms/1800.0ms
+[PASS] drill-asym-path-009 (asymmetric-routing-drill/BLACKHOLE_ROUTE_LEAK) prefix=10.99.0.0/16 conv=120.0ms/2000.0ms
+[PASS] drill-bgp-withdraw-001 (bgp-route-withdrawal/BGP_WITHDRAWAL) prefix=10.10.0.0/16 conv=420.0ms/1500.0ms
+[PASS] drill-bgp-withdraw-002 (bgp-route-withdrawal/PRIMARY_LINK_DOWN) prefix=172.24.0.0/16 conv=680.0ms/2000.0ms
+[PASS] drill-bgp-withdraw-003 (bgp-route-withdrawal/BLACKHOLE_ROUTE_LEAK) prefix=198.51.100.0/24 conv=390.0ms/1200.0ms
+[PASS] drill-flap-damp-010 (route-flap-dampening/ROUTE_FLAP_STORM) prefix=172.16.40.0/24 conv=1120.0ms/3000.0ms
+[PASS] drill-flap-damp-011 (route-flap-dampening/ROUTE_FLAP_STORM) prefix=10.50.0.0/16 conv=950.0ms/2800.0ms
+[PASS] drill-flap-damp-012 (route-flap-dampening/BGP_WITHDRAWAL) prefix=10.60.0.0/16 conv=780.0ms/2500.0ms
+[PASS] drill-tgw-failover-004 (transit-gateway-failover/PRIMARY_LINK_DOWN) prefix=10.20.0.0/16 conv=510.0ms/1800.0ms
+[PASS] drill-tgw-failover-005 (transit-gateway-failover/BGP_WITHDRAWAL) prefix=10.250.0.0/16 conv=740.0ms/2200.0ms
+[PASS] drill-tgw-failover-006 (transit-gateway-failover/PRIMARY_LINK_DOWN) prefix=10.40.0.0/16 conv=890.0ms/2500.0ms
+----------------------------------------------------------
+TOTAL=12 PASS=12 FAIL=0

@@ -1,0 +1,6 @@
+flowchart TB
+    M1["bgp-drill-injector"] --> Stack["transit-routing-gameday-suite"]
+    M2["transit-failover-probe"] --> Stack
+    M3["route-table-snapshotter"] --> Stack
+    M4["convergence-telemetry-sink"] --> Stack
+    M5["drill-evidence-vault"] --> Stack

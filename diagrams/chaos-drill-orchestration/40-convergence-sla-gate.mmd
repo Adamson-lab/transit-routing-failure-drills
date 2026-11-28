@@ -1,0 +1,4 @@
+flowchart LR
+    Sim["simulated_convergence_ms"] --> Le{"<= max_convergence_ms?"}
+    Le -->|Yes| Pass["Convergence SLA Met"]
+    Le -->|No| Fail["Convergence SLA Violated"]

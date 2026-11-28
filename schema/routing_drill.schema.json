@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Declarative Transit Routing Failure Drill Specification",
+  "type": "object",
+  "required": [
+    "drill_id",
+    "provider",
+    "environment",
+    "fault_type",
+    "prefix_cidr",
+    "local_asn",
+    "peer_asn",
+    "failover_expected",
+    "max_convergence_ms",
+    "simulated_convergence_ms",
+    "max_loss_pct",
+    "simulated_loss_pct",
+    "failover_succeeded",
+    "blackhole_detected",
+    "owner_team"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "drill_id": { "type": "string", "minLength": 4, "maxLength": 64 },
+    "provider": {
+      "enum": [
+        "bgp-route-withdrawal",
+        "transit-gateway-failover",
+        "asymmetric-routing-drill",
+        "route-flap-dampening"
+      ]
+    },
+    "environment": { "enum": ["prod", "staging", "dev", "shared-services", "wan-core"] },
+    "fault_type": {
+      "enum": [
+        "PRIMARY_LINK_DOWN",
+        "BGP_WITHDRAWAL",
+        "ROUTE_FLAP_STORM",
+        "ASYMMETRIC_PATH_SHIFT",
+        "BLACKHOLE_ROUTE_LEAK"
+      ]
+    },
+    "prefix_cidr": { "type": "string", "minLength": 7, "maxLength": 43 },
+    "local_asn": { "type": "integer", "minimum": 1, "maximum": 4294967294 },
+    "peer_asn": { "type": "integer", "minimum": 1, "maximum": 4294967294 },
+    "failover_expected": { "type": "boolean" },
+    "max_convergence_ms": { "type": "number", "minimum": 1.0, "maximum": 60000.0 },
+    "simulated_convergence_ms": { "type": "number", "minimum": 0.0, "maximum": 60000.0 },
+    "max_loss_pct": { "type": "number", "minimum": 0.0, "maximum": 100.0 },
+    "simulated_loss_pct": { "type": "number", "minimum": 0.0, "maximum": 100.0 },
+    "failover_succeeded": { "type": "boolean" },
+    "blackhole_detected": { "type": "boolean" },
+    "owner_team": { "type": "string", "minLength": 2, "maxLength": 64 }
+  }
+}

@@ -1,0 +1,4 @@
+provider_id: route-flap-dampening
+drill_engine: BGP_FLAP_SUPPRESSION_AND_PENALTY_DECAY_SIM
+default_max_convergence_ms: 3000.0
+tracks_as_path_shift: true

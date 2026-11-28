@@ -1,0 +1,28 @@
+{
+  "blackhole_detected": false,
+  "convergence_within_sla": true,
+  "drill_id": "drill-bgp-withdraw-002",
+  "drill_tags": [
+    "critical_transit",
+    "failover_required",
+    "zero_blackhole",
+    "convergence_loss_sla_met"
+  ],
+  "environment": "wan-core",
+  "failover_expected": true,
+  "failover_matched": true,
+  "failover_succeeded": true,
+  "failure_reasons": [],
+  "fault_type": "PRIMARY_LINK_DOWN",
+  "local_asn": 64512,
+  "loss_within_sla": true,
+  "max_convergence_ms": 2000.0,
+  "max_loss_pct": 1.0,
+  "owner_team": "backbone-net",
+  "peer_asn": 65002,
+  "prefix_cidr": "172.24.0.0/16",
+  "provider": "bgp-route-withdrawal",
+  "simulated_convergence_ms": 680.0,
+  "simulated_loss_pct": 0.2,
+  "status": "PASS"
+}

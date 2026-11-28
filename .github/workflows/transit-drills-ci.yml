@@ -1,0 +1,30 @@
+name: Transit Routing Failure Drills CI
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  verify-transit-drill-engine:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run Doctor Preflight
+        run: python3 scripts/doctor.py
+      - name: Validate Transit Routing Drill Suites
+        env:
+          PYTHONPATH: src
+        run: python3 -m drillctl.cli validate
+      - name: Compile Drill Reports & SHA-256 Ledger
+        env:
+          PYTHONPATH: src
+        run: python3 -m drillctl.cli compile
+      - name: Run Full Unit & Benchmark Test Suite
+        run: python3 -m unittest discover -s tests -p "test_*.py" -v

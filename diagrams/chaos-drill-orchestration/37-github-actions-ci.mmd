@@ -1,0 +1,5 @@
+flowchart LR
+    Push["Push / PR"] --> Doc["doctor.py"]
+    Doc --> Val["drillctl validate"]
+    Val --> Comp["drillctl compile"]
+    Comp --> Test["unittest discover"]

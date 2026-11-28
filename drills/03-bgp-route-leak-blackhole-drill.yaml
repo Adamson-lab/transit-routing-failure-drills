@@ -1,0 +1,15 @@
+drill_id: drill-bgp-withdraw-003
+provider: bgp-route-withdrawal
+environment: prod
+fault_type: BLACKHOLE_ROUTE_LEAK
+prefix_cidr: 198.51.100.0/24
+local_asn: 64512
+peer_asn: 65003
+failover_expected: true
+max_convergence_ms: 1200.0
+simulated_convergence_ms: 390.0
+max_loss_pct: 0.5
+simulated_loss_pct: 0.05
+failover_succeeded: true
+blackhole_detected: false
+owner_team: edge-routing

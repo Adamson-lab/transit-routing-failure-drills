@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="transit-routing-failure-drills" tests="12" failures="0" errors="0">
+  <testcase classname="asymmetric-routing-drill" name="drill-asym-path-007" time="0.4600"/>
+  <testcase classname="asymmetric-routing-drill" name="drill-asym-path-008" time="0.5900"/>
+  <testcase classname="asymmetric-routing-drill" name="drill-asym-path-009" time="0.1200"/>
+  <testcase classname="bgp-route-withdrawal" name="drill-bgp-withdraw-001" time="0.4200"/>
+  <testcase classname="bgp-route-withdrawal" name="drill-bgp-withdraw-002" time="0.6800"/>
+  <testcase classname="bgp-route-withdrawal" name="drill-bgp-withdraw-003" time="0.3900"/>
+  <testcase classname="route-flap-dampening" name="drill-flap-damp-010" time="1.1200"/>
+  <testcase classname="route-flap-dampening" name="drill-flap-damp-011" time="0.9500"/>
+  <testcase classname="route-flap-dampening" name="drill-flap-damp-012" time="0.7800"/>
+  <testcase classname="transit-gateway-failover" name="drill-tgw-failover-004" time="0.5100"/>
+  <testcase classname="transit-gateway-failover" name="drill-tgw-failover-005" time="0.7400"/>
+  <testcase classname="transit-gateway-failover" name="drill-tgw-failover-006" time="0.8900"/>
+</testsuite>

@@ -1,0 +1,15 @@
+drill_id: drill-tgw-failover-005
+provider: transit-gateway-failover
+environment: shared-services
+fault_type: BGP_WITHDRAWAL
+prefix_cidr: 10.250.0.0/16
+local_asn: 64520
+peer_asn: 65102
+failover_expected: true
+max_convergence_ms: 2200.0
+simulated_convergence_ms: 740.0
+max_loss_pct: 0.5
+simulated_loss_pct: 0.12
+failover_succeeded: true
+blackhole_detected: false
+owner_team: shared-infra

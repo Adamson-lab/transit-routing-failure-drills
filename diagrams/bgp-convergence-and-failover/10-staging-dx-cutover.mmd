@@ -1,0 +1,3 @@
+flowchart LR
+    Stg["10.40.0.0/16"] -->|Link Down| DX["Direct Connect"]
+    DX -->|890ms <= 2500ms| VPN["Backup IPsec"]

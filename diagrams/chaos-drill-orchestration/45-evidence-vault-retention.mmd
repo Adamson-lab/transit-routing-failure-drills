@@ -1,0 +1,3 @@
+flowchart LR
+    Vault["drill-evidence-vault"] --> Ret["retention_days >= 90 (365)"]
+    Ret --> Imm["immutable_log = true"]

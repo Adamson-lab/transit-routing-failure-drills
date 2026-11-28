@@ -1,0 +1,3 @@
+flowchart LR
+    Input["Drill Spec"] --> Rego["policies/transit_drill_guardrails.rego"]
+    Rego --> Allow["allow_drill"]

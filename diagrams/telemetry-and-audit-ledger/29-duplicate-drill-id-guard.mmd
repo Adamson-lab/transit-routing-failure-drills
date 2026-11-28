@@ -1,0 +1,4 @@
+flowchart LR
+    ID["drill_id"] --> Seen{"Duplicate ID?"}
+    Seen -->|Yes| Err["Reject Duplicate"]
+    Seen -->|No| Keep["Accept Drill"]
